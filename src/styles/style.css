@@ -163,5 +163,18 @@ main {
 
 .player--winner .name {
   font-weight: 700;
-  color: #c7365f;
+  color: #fff;
+}
+.hidden {
+  display: none;
+}
+.player--winner .score {
+  color: #8e3;
+}
+.player--winner .current {
+  background-color: #8e3;
+}
+.player--winner .current-label,
+.player--winner .current-score {
+  color: #000;
 }
